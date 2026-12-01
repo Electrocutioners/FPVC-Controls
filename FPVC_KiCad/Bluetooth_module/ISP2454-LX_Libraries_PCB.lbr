@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="6.6.0">
+  <drawing>
+    <settings>
+      <setting alwaysvectorfont="no" verticaltext="up" />
+      <setting verticaltext="up" />
+    </settings>
+    <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch" />
+    <layers>
+      <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes" />
+      <layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes" />
+      <layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes" />
+      <layer number="18" name="Vias" color="2" fill="1" visible="no" active="yes" />
+      <layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="yes" />
+      <layer number="20" name="Dimension" color="15" fill="1" visible="yes" active="yes" />
+      <layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="22" name="bPlace" color="7" fill="1" visible="no" active="yes" />
+      <layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes" />
+      <layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="yes" />
+      <layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="26" name="bNames" color="7" fill="1" visible="no" active="yes" />
+      <layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="28" name="bValues" color="7" fill="1" visible="no" active="yes" />
+      <layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes" />
+      <layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes" />
+      <layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes" />
+      <layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes" />
+      <layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes" />
+      <layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes" />
+      <layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes" />
+      <layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes" />
+      <layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes" />
+      <layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes" />
+      <layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="yes" />
+      <layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="yes" />
+      <layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="yes" />
+      <layer number="42" name="bRestrict" color="1" fill="10" visible="no" active="yes" />
+      <layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="yes" />
+      <layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes" />
+      <layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes" />
+      <layer number="46" name="Milling" color="3" fill="1" visible="yes" active="yes" />
+      <layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes" />
+      <layer number="48" name="Document" color="7" fill="1" visible="no" active="yes" />
+      <layer number="49" name="Reference" color="7" fill="1" visible="no" active="yes" />
+      <layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="52" name="bDocu" color="7" fill="1" visible="no" active="yes" />
+      <layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes" />
+      <layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes" />
+      <layer number="93" name="Pins" color="2" fill="1" visible="yes" active="yes" />
+      <layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes" />
+      <layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes" />
+      <layer number="98" name="Guide" color="6" fill="1" visible="yes" active="yes" />
+      <layer number="4" name="Route4" color="1" fill="4" visible="no" active="no" />
+      <layer number="5" name="Route5" color="4" fill="4" visible="no" active="no" />
+      <layer number="6" name="Route6" color="1" fill="8" visible="no" active="no" />
+      <layer number="7" name="Route7" color="4" fill="8" visible="no" active="no" />
+      <layer number="8" name="Route8" color="1" fill="2" visible="no" active="no" />
+      <layer number="9" name="Route9" color="4" fill="2" visible="no" active="no" />
+      <layer number="10" name="Route10" color="1" fill="7" visible="no" active="no" />
+      <layer number="11" name="Route11" color="4" fill="7" visible="no" active="no" />
+      <layer number="12" name="Route12" color="1" fill="5" visible="no" active="no" />
+      <layer number="13" name="Route13" color="4" fill="5" visible="no" active="no" />
+      <layer number="14" name="Route14" color="1" fill="6" visible="no" active="no" />
+      <layer number="15" name="Route15" color="4" fill="6" visible="no" active="no" />
+      <layer number="2" name="Route2" color="1" fill="3" visible="no" active="no" />
+      <layer number="3" name="Route3" color="4" fill="3" visible="no" active="no" />
+    </layers>
+    <library>
+      <description>Imported from Altium Designer&amp;reg; library: ISP2454-LX_Libraries.PcbLib</description>
+      <packages>
+        <package name="ISP2454">
+          <smd name="2" x="-3.6999976799999996" y="2.6002487999999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="4" x="-3.6999976799999996" y="1.9502475599999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="6" x="-3.6999976799999996" y="1.30024886" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="8" x="-2.59999988" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="10" x="-1.9499986399999998" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="12" x="-1.29999994" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="14" x="-0.6499986999999999" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="16" x="0.0" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="18" x="0.6500012399999999" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="20" x="1.29999994" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="22" x="1.95000118" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="24" x="2.59999988" y="0.20025105999999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="26" x="3.7000002199999997" y="1.30024886" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="28" x="3.7000002199999997" y="1.9502475599999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="30" x="3.7000002199999997" y="2.6002487999999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="32" x="2.59999988" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="34" x="1.9499986399999998" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="36" x="1.29999994" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="38" x="0.6499986999999999" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="40" x="0.0" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="42" x="-0.6500012399999999" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="44" x="-1.29999994" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="46" x="-1.95000118" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="48" x="-2.59999988" y="3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="1" x="-3.50000062" y="3.5002520799999997" dx="0.8000009399999999" dy="0.8000009399999999" layer="1" rot="R0.0" />
+          <smd name="7" x="-3.50000062" y="0.40025066" dx="0.8000009399999999" dy="0.8000009399999999" layer="1" rot="R0.0" />
+          <smd name="25" x="3.50000062" y="0.40025066" dx="0.8000009399999999" dy="0.8000009399999999" layer="1" rot="R0.0" />
+          <smd name="31" x="3.50000062" y="3.5002520799999997" dx="0.8000009399999999" dy="0.8000009399999999" layer="1" rot="R0.0" />
+          <smd name="49" x="-3.6999976799999996" y="-0.54974998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="50" x="-3.6999976799999996" y="-1.54975052" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="51" x="-3.6999976799999996" y="-2.5497485199999996" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="52" x="-3.50000062" y="-3.4997491599999995" dx="0.8000009399999999" dy="0.8000009399999999" layer="1" rot="R0.0" />
+          <smd name="53" x="-2.50000008" y="-3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="54" x="-1.49999954" y="-3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="55" x="-0.49999899999999997" y="-3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="56" x="0.49999899999999997" y="-3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="57" x="1.49999954" y="-3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="58" x="2.50000008" y="-3.7002491399999995" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="59" x="3.50000062" y="-3.4997491599999995" dx="0.8000009399999999" dy="0.8000009399999999" layer="1" rot="R0.0" />
+          <smd name="60" x="3.7000002199999997" y="-2.5497485199999996" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="61" x="3.7000002199999997" y="-1.5497479799999998" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="62" x="3.7000002199999997" y="-0.54974744" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="3" x="-3.04999898" y="2.27525072" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="5" x="-3.04999898" y="1.62524948" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="9" x="-2.27499926" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="11" x="-1.6249980199999998" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="13" x="-0.9749993199999999" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="15" x="-0.32499807999999997" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="17" x="0.32500061999999996" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="19" x="0.9750018599999999" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="21" x="1.62500056" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="23" x="2.2750017999999996" y="0.8502523" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="29" x="3.05000152" y="2.27525072" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="27" x="3.05000152" y="1.62524948" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="33" x="2.27499926" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="35" x="1.6249980199999998" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="37" x="0.9749993199999999" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="39" x="0.32499807999999997" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="41" x="-0.32500061999999996" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="43" x="-0.9750018599999999" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="45" x="-1.62500056" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <smd name="47" x="-2.2750017999999996" y="3.0502504399999997" dx="0.39999919999999994" dy="0.39999919999999994" layer="1" rot="R0.0" />
+          <wire x1="-0.49999899999999997" y1="-1.4997480799999998" x2="0.50000154" y2="-1.4997480799999998" layer="51" width="0.09999979999999999" />
+          <wire x1="0.0" y1="-1.9997496199999998" x2="0.0" y2="-0.99974908" layer="51" width="0.09999979999999999" />
+          <wire x1="-3.9999996199999996" y1="-3.9997481599999998" x2="-3.9999996199999996" y2="4.00025108" layer="51" width="0.09999979999999999" />
+          <wire x1="-3.9999996199999996" y1="-3.9997481599999998" x2="3.9999996199999996" y2="-3.9997481599999998" layer="51" width="0.09999979999999999" />
+          <wire x1="3.9999996199999996" y1="-3.9997481599999998" x2="3.9999996199999996" y2="4.00025108" layer="51" width="0.09999979999999999" />
+          <wire x1="-3.9999996199999996" y1="4.00025108" x2="3.9999996199999996" y2="4.00025108" layer="51" width="0.09999979999999999" />
+          <text x="0.0" y="0.0" font="vector" layer="25" size="1.2699999999999998" rot="R0.0">&gt;NAME</text>
+          <text x="0.0" y="-1.5239999999999998" font="vector" layer="27" size="1.2699999999999998" rot="R0.0">&gt;VALUE</text>
+        </package>
+      </packages>
+      <symbols />
+      <devicesets />
+    </library>
+  </drawing>
+</eagle>

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ISP2454-LX-RS") (type "Legacy") (uri "C:/Users/dj3138cc/OneDrive - Minnesota State/KiCAD/BT module libraries/ISP2454-LX-RS/KiCad/ISP2454-LX-RS.mod") (options "") (descr ""))
+)

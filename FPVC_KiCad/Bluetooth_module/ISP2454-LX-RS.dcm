@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ISP2454-LX-RS
+D Bluetooth Bluetooth v6.0 Transceiver Module 2.4GHz Integrated, Chip Surface Mount, 3.3mA, 1.7V ~ 3.6V, -40C ~ 105C
+K
+F https://www.insightsip.com/fichiers_insightsip/pdf/ble/ISP2454/isp_ble_DS2454.pdf
+$ENDCMP
+#
+#End Doc Library
