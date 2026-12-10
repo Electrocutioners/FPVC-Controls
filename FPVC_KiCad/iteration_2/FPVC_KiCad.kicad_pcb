@@ -123,7 +123,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "/Users/retekhmenheer/Downloads/FPVC-Controls/FPVC_KiCad/pcb-design-v1/")
+			(outputdirectory "../pcb-design-v3/")
 		)
 	)
 	(property "CONFIGURATIONPARAMETERS" "")

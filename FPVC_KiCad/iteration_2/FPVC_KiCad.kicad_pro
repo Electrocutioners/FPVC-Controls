@@ -541,7 +541,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "/Users/retekhmenheer/Downloads/FPVC-Controls/FPVC_KiCad/pcb-design-v1/",
+      "plot": "../pcb-design-v3/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
